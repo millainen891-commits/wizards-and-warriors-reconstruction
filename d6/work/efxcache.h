@@ -1,0 +1,117 @@
+#ifndef WW_EFXCACHE_H
+#define WW_EFXCACHE_H
+
+#include "d6types.h"
+#include "anim.h"
+
+#define FXC_DRAGFIRE (0)
+#define FXC_DRAGICE (1)
+#define FXC_POIS (2)
+#define FXC_FBOMB (3)
+#define FXC_PORTAL (4)
+#define FXC_NUKEATOM (5)
+#define FXC_SHROOM (6)
+#define FXC_BLOODC1 (7)
+#define FXC_BLOODC2 (8)
+#define FXC_BONEC1 (9)
+#define FXC_SLIMEC1 (10)
+#define FXC_GBLOOD (11)
+#define FXC_FIREWALL (12)
+#define FXC_DISPELL (14)
+#define FXC_POOF (15)
+#define FXC_HBREATH (16)
+#define FXC_DBREATH (17)
+#define FXC_GAZE (18)
+#define FXC_GAZEGLOW (19)
+#define FXC_SLIMESPIT (20)
+#define FXC_LIGHT (21)
+#define FXC_BURNEX (22)
+#define FXC_BLUELIGHT (23)
+#define FXC_PAINEX (24)
+#define FXC_PAINEXP (25)
+#define FXC_BLESS (26)
+#define FXC_SPIKEBALL (27)
+#define FXC_SPARKBALL (28)
+#define FXC_SPARKEX (29)
+#define FXC_YELLOWEXP (30)
+#define FXC_ZAP (31)
+#define FXC_ZAPGLOW (32)
+#define FXC_LIGHTBEAM (33)
+#define FXC_GREENEXP (34)
+#define FXC_MMEX (35)
+#define FXC_LIGHTNING (36)
+#define FXC_LIGHTNGLOW (37)
+#define FXC_DRAIN (38)
+#define FXC_DRAINGLOW (39)
+#define FXC_VOMIT (40)
+#define FXC_EYE (41)
+#define FXC_PSPARK (42)
+#define FXC_YSPARK (43)
+#define FXC_RSPARK (44)
+#define FXC_BSPARK (45)
+#define FXC_GSPARK (46)
+#define FXC_GBSPARK (47)
+#define FXC_PPSPARK (48)
+#define FXC_PRSPARK (49)
+#define FXC_YGSPARK (50)
+#define FXC_EXPLOSION (51)
+#define FXC_METEOREX (52)
+#define FXC_IEXPLODE (53)
+#define FXC_BBEXP (54)
+#define FXC_FLASH (55)
+#define FXC_PART_BBLOBA (56)
+#define FXC_PART_BBLOBB (57)
+#define FXC_PART_GBLOBA (58)
+#define FXC_PART_GBLOBB (59)
+#define FXC_PART_GRBLOBA (60)
+#define FXC_PART_GRBLOBB (61)
+#define FXC_PART_RBLOBA (62)
+#define FXC_PART_RBLOBB (63)
+#define FXC_PART_BBOLTA (64)
+#define FXC_PART_BBOLTB (65)
+#define FXC_PART_BBOLTC (66)
+#define FXC_PART_GBOLTA (67)
+#define FXC_PART_GBOLTB (68)
+#define FXC_PART_GBOLTC (69)
+#define FXC_PART_MBOLTA (70)
+#define FXC_PART_MBOLTB (71)
+#define FXC_PART_MBOLTC (72)
+#define FXC_PART_BPULSE (73)
+#define FXC_PART_GPULSE (74)
+#define FXC_PART_GRPULSE (75)
+#define FXC_PART_RPULSE (76)
+#define FXC_PART_BSTAR (77)
+#define FXC_PART_GSTAR (78)
+#define FXC_PART_GRSTAR (79)
+#define FXC_PART_RSTAR (80)
+#define FXC_PART_FIRE (81)
+#define FXC_PART_POIS (82)
+#define FXC_PART_PAIN (83)
+#define FXC_PART_ICE (84)
+#define FXC_PART_FLYA (85)
+#define FXC_PART_FLYB (86)
+#define FXC_PART_FLYC (87)
+#define FXC_PART_SMOKE (88)
+#define FXC_PART_MMA (89)
+#define FXC_PART_MMB (90)
+#define FXC_PART_MMC (91)
+#define FXC_PART_WATERDRP (92)
+#define FXC_PART_SPORE (93)
+#define NUM_EFX (94)
+
+#define FXCF_LOADED (0x01)
+
+struct FXCItem {
+	u32 flags;
+	int size;
+	Anim *data;
+};
+
+typedef struct FXCItem FXCItem;
+
+Anim *FXC_GetItemData(int id);
+void FXC_PurgeToMaxSize(void);
+void FXC_PurgeAll(void);
+void FXC_InitEFXList(void);
+
+#endif

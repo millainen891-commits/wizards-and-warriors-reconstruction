@@ -1,0 +1,86 @@
+#ifndef WW_CMD_H
+#define WW_CMD_H
+
+#include "d6types.h"
+
+extern int g_vd_in;
+extern int g_vd_out;
+
+void Cmd_Bind(void);
+void Cmd_UnbindAll(void);
+void Cmd_Unbind(void);
+void Cmd_Exec(void);
+void Cmd_Forward(void);
+void Cmd_NoForward(void);
+void Cmd_Back(void);
+void Cmd_NoBack(void);
+void Cmd_MoveRight(void);
+void Cmd_NoMoveRight(void);
+void Cmd_MoveLeft(void);
+void Cmd_NoMoveLeft(void);
+void Cmd_Jump(void);
+void Cmd_NoJump(void);
+void Cmd_LookUp(void);
+void Cmd_NoLookUp(void);
+void Cmd_LookDown(void);
+void Cmd_NoLookDown(void);
+void Cmd_LookRight(void);
+void Cmd_NoLookRight(void);
+void Cmd_LookLeft(void);
+void Cmd_NoLookLeft(void);
+void Cmd_CenterView(void);
+void Cmd_ViewRes(void);
+void Cmd_Mouse_X_Axis(void);
+void Cmd_Mouse_Y_Axis(void);
+void Cmd_HK_Fight(void);
+void Cmd_HK_Spell(void);
+void Cmd_HK_Thief(void);
+void Cmd_HK_Use(void);
+void Cmd_HK_Talk(void);
+void Cmd_HK_Give(void);
+void Cmd_HK_Orders(void);
+void Cmd_HK_Drag(void);
+void Cmd_HK_Sneak(void);
+void Cmd_TogglePhaseClock(void);
+void Cmd_Pass(void);
+void Cmd_DevStats(void);
+void Cmd_MoveArrows(void);
+void Cmd_CameraToggle(void);
+void Cmd_Pause(void);
+void Cmd_NoViewDistIn(void);
+void Cmd_ViewDistIn(void);
+void Cmd_NoViewDistOut(void);
+void Cmd_ViewDistOut(void);
+void Cmd_Fly(void);
+void Cmd_RemoteCyc(void);
+void Cmd_RemoteOff(void);
+void Cmd_Weather(void);
+void Cmd_Debug(void);
+void Cmd_Kill(void);
+void Cmd_GenEnc(void);
+void Cmd_MonFreeze(void);
+void Cmd_Passive(void);
+void Cmd_WizardEyeToggle(void);
+void Cmd_ToggleY(void);
+void Cmd_ToggleX(void);
+void Cmd_SwingLeft(void);
+void Cmd_NoSwingLeft(void);
+void Cmd_SwingRight(void);
+void Cmd_NoSwingRight(void);
+void Cmd_SwingLock(void);
+void Cmd_ToggleModelMipOff(void);
+void Cmd_ToggleModelMipOn(void);
+void Cmd_RunMove(void);
+void Cmd_NoRunMove(void);
+void Cmd_SafeModeOverride(void);
+void Cmd_NoSafeModeOverride(void);
+void Cmd_CamMove(void);
+void Cmd_NoCamMove(void);
+void Cmd_CamZoomIn(void);
+void Cmd_NoCamZoomIn(void);
+void Cmd_CamZoomOut(void);
+void Cmd_NoCamZoomOut(void);
+void Cmd_JHPTest0(void);
+void Cmd_JHPTest1(void);
+
+#endif
